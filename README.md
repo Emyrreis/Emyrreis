@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">📚 Sou estudante de Engenharia de Software e formada em Técnico em Informática pelo SENAI. Tenho experiência prática em diferentes áreas de TI, incluindo desenvolvimento, testes automatizados com Cypress, prototipação em Figma e suporte a usuários.<br><br>🎲 Atualmente, atuo como estagiária no departamento de Inteligência Comercial, onde trabalho com análise e transformação de dados em informações estratégicas, manutenção de relatórios em Power BI, criação de relatórios para vendas e apoio à equipe comercial.<br><br>🎯 Meu foco é consolidar minha carreira em Data Analytics, aplicando habilidades em SQL, Power BI, Python e métricas de negócio para transformar dados em insights que apoiam a tomada de decisão.</p>
+<p align="left">📚 Sou estudante de Engenharia de Software e formada em Técnico em Informática pelo SENAI. Tenho experiência prática em diferentes áreas de TI, incluindo desenvolvimento, testes automatizados com Cypress, prototipação em Figma e suporte a usuários.<br><br>🎲 Atualmente, atuo como assistente no departamento de Inteligência Comercial, onde trabalho com análise e transformação de dados em informações estratégicas, manutenção de relatórios em Power BI, criação de relatórios para vendas e apoio à equipe comercial.<br><br>🎯 Meu foco é consolidar minha carreira em Data Analytics, aplicando habilidades em SQL, Power BI, Python e métricas de negócio para transformar dados em insights que apoiam a tomada de decisão.</p>
 
 ###
 
