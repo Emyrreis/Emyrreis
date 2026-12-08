@@ -2,7 +2,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=EFE8DD&height=120&section=header"/>
 
 <div align="center">
-  
+
+## <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px"> Hello, world! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px">
  👩🏻‍💻 Estudante de Engenharia de Software<br>
  ⚡ Formada em Técnico em Informática pelo SENAI<br>
  🎲 Assistente de Inteligência Comercial e entusiasta em Data Analytics<br>
