@@ -3,10 +3,10 @@
 
 <div align="center">
   
-## <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px"> Hello, world! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px"> Eu sou Larissa Albuquerque
- 👩🏻‍💻 AI Engineer & Desenvolvedora Fullstack, criativa e apaixonada por tecnologia.<br>
- ⚡ Formada em SI na UNICAP<br>
- 👩‍🎓 Mestranda em Ciências da Computação no CIn-UFPE<br>
+## <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px"> Hello, world! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px">
+ 👩🏻‍💻 Estudante de Engenharia de Software.<br>
+ ⚡ Formada em Técnico em Informática pelo SENAI<br>
+ 👩‍🎓 Assistente de Inteligência Comercial e entusiasta de Data Analytics<br>
 </div>
 
 <div align="center">
