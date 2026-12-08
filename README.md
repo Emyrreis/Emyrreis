@@ -6,7 +6,7 @@
 ## <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px"> Hello, world! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px">
  👩🏻‍💻 Estudante de Engenharia de Software.<br>
  ⚡ Formada em Técnico em Informática pelo SENAI<br>
- 👩‍🎓 Assistente de Inteligência Comercial e entusiasta de Data Analytics<br>
+ 🎲 Assistente de Inteligência Comercial e entusiasta de Data Analytics<br>
 </div>
 
 <!-- Distintivos de Linguagens e Habilidades -->
@@ -24,32 +24,10 @@
 </div>
 <br>
 
-<!-- Contador de Visitantes 
-<div align="center">
-  <br><p align="center"><b>Quantidade de visitantes</b></p>  
-  <p align="center"><img align="center" src="https://profile-counter.glitch.me/{larialbu}/count.svg" /></p> 
-  <br>
-</div> -->
-
 <div align="center"> 
-  <a href="https://www.laricode.com/" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-4079a8?style=for-the-badge&logo=vercel&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/lari.devcoding" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="mailto:larissaamca1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/larissa-albuquerque-39133a239/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <a href="mailto:vitoria.emylly0405@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/SEU-USUARIO/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
-
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/larialbu/larialbu/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/larialbu/larialbu/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/larialbu/larialbu/output/github-contribution-grid-snake.svg">
-</picture>
-
-<!--
-## 🏆 GitHub Trophies
-<div align="center"> 
-   <img height="180em" src="https://github-profile-trophy.vercel.app/?username=larialbu&theme=onedark&no-frame=true&no-bg=true&margin-w=15"/>
-</div>
--->
 
 ---
 
